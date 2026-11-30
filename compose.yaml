@@ -21,7 +21,7 @@ x-hardening: &hardening
 services:
   minecraft:
     <<: *hardening
-    image: itzg/minecraft-server:2026.10.1-java21@sha256:07ab333a8542208c4c863a78fd3cf3fd1138d5a2e118306e1a316d202f69ab74
+    image: itzg/minecraft-server:2026.11.1-java21@sha256:162c4ef04ce49aad1f3f2f882fe5f0926531db015d8db70e06ce2623466163b7
     # Runs as the installing user's UID/GID (written to .env by setup.sh), never as root.
     user: "${PUID:?Run scripts/setup.sh first}:${PGID:?Run scripts/setup.sh first}"
     restart: unless-stopped
