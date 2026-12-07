@@ -102,7 +102,7 @@ services:
 
   backup:
     <<: *hardening
-    image: itzg/mc-backup:2026.10.3@sha256:f86cf8466e203ebffaef2c020de35aaafbab18327ce0d3f63253f1b000d131d6
+    image: itzg/mc-backup:2026.12.0@sha256:a5a96293373e8b45de0279fee3e1c64faa01f07fc6963d2dd9ce27168da62ce2
     user: "${PUID}:${PGID}"
     restart: unless-stopped
     depends_on:
